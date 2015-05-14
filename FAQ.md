@@ -1,5 +1,5 @@
 ## What is the branching model?
-> Simple. The `master` branch is the stable, release branch. Everything else are either feature branches, or version branches. `keyboard-dev`, introduced in May 2015, for an example, was created for the development of the PS/2 and Keyboard drivers. Things end up in `master` after development of them has reached feature-completeness fot that specific branch. Version branches, such as `type-dev`for 0.0.X versions are Synced into `master` as frequently as possible, given bugfreeness.
+> Simple. The `master` branch is the stable, release branch. Everything else are either feature branches, or version branches. `keyboard-dev`, introduced in May 2015, for an example, was created for the development of the PS/2 and Keyboard drivers. Things end up in `master` after development of them has reached feature-completeness fot that specific branch. Version branches are Synced into `master` as frequently as possible, given bugfreeness.
 
 ## Name?
 > `OSZin` and `OSZin` only. Anything else is wrong.

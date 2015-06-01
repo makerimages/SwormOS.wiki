@@ -1,6 +1,6 @@
 ## Dependencies
 * A i686-elf cross compiler. The instructions of building one can be found [here](http://wiki.osdev.org/GCC_Cross-Compiler).
-* The sources cloned from Github, like so: `git clone https://github.com/makerimages/OSZin`
+* The repo cloned: `git clone https://github.com/makerimages/OSZin`
 * GNU Make
 * GRUB2
 * xorriso

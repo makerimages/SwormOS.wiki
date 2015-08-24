@@ -1,6 +1,6 @@
 ## OS Zin branches
 
-The OS Zin repository contains various `branches`. These contain different stages of the OS. The master branch should **never-ever-ever** be tinkered with directly, this is what goes to release for the users. 
+The OS Zin repository contains various `branches`. These contain different stages of the OS. The master branch should **never-ever-ever** be tinkered with directly, this is stable and goes to release for the users. 
 
 Starting version 0.1 release, `version` branches will be introduced. These are the in-development versions of `master` for different versions of the OS. Version branches are manually merged to `master`, once valid (eg. when a feature or a critical bugfix gets completed). 
 
